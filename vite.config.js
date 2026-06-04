@@ -1,5 +1,7 @@
 import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
-  base: '/20260604/', // 確保路徑正確
+  plugins: [vue()],
+  base: '/20260604/'   // ← 改成你的 GitHub Repository 名稱
 })
