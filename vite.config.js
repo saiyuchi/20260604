@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
-import vue from '@vitejs/plugin-vue'
+import react from '@vitejs/plugin-react' // 如果是 Vue 就用 vue()
 
 export default defineConfig({
-  plugins: [vue()],
-  base: '/20260604/'   // ← 改成你的 GitHub Repository 名稱
+  plugins: [react()],
+  base: '/20260604/', // ⚠️ 請把這裡改為您的 Repository 名稱，前後都要有斜線
 })
